@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from knucklebones-ai!")
+"""Knucklebones AI package."""
+
+__all__ = []

@@ -23,6 +23,11 @@ class Board:
     def is_col_available(self, col: int) -> bool:
         return self._data[col, 0] > 0
 
+    def column_faces(self, col: int) -> list[int]:
+        """Faces in one column as a multiset. Dice order is not stored."""
+        assert 0 <= col < 3
+        return [val for val in range(1, 7) for _ in range(int(self._data[col, val]))]
+
     def get_points(self) -> int:
         return sum(val * int(count) ** 2 for col in self._data for val, count in enumerate(col))
 
