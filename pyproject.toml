@@ -7,7 +7,9 @@ authors = [
     { name = "Bartłomiej Kochanek", email = "bkochanek4@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+]
 
 [project.scripts]
 knucklebones-ai = "knucklebones_ai:main"
