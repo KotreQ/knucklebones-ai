@@ -42,6 +42,7 @@ class State:
             assert self.player in (Player.PLAYER_ROLL, Player.OPPONENT_ROLL)
         else:
             assert self.player in (Player.PLAYER, Player.OPPONENT)
+            assert 1 <= self.roll <= 6, "cannot place without a pending die"
 
         new_player = Player((self.player.value + 1) % len(Player))
 
